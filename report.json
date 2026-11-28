@@ -1,0 +1,5 @@
+{
+  "scenario": "Large_Stress",
+  "edf_greedy": { "makespan": 151, "deadline_misses": 46, "energy_wh": 3764.83, "runtime_ms": 0.0000 },
+  "sjf_power": { "makespan": 157, "deadline_misses": 28, "energy_wh": 3759.83, "runtime_ms": 0.0000 }
+}
