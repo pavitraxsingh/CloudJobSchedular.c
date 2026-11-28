@@ -1,3 +1,3 @@
 scenario,strategy,makespan,deadline_misses,energy_wh,runtime_ms
-Large_Stress,EDF_Greedy,151,46,3764.83,0.0000
-Large_Stress,SJF_Power,157,28,3759.83,0.0000
+Capacity_Shock,EDF_Greedy,56,8,1024.50,0.0000
+Capacity_Shock,SJF_Power,56,7,1024.50,0.0000
